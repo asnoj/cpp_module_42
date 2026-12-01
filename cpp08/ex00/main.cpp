@@ -2,7 +2,7 @@
 #include <vector>
 #include <list>
 #include <deque>
-#include "easyfind.hpp"
+#include "Easyfind.hpp"
 
 int main(void)
 {
